@@ -327,6 +327,7 @@ const ARTICLE_GROUPS = (function() {
         // Japan Oita
         makeGroup([
             ['japan_oita1.html', '유후인 료칸, 먹거리 정복'],
+            ['japan_oita2.html', '벳푸 자가용 사파리, 전망대']
         ]),
         // Kazakhstan
         makeGroup([
